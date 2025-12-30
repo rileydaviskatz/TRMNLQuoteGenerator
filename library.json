@@ -1,0 +1,119 @@
+{
+ "library" : [
+   {"title" : "The Phone Booth At The Edge of The World",
+     "quotes" : ["Childhood taught us something different, Yui thought, that all you needed to do was reach out your hand in the right direction and it was there to be taken.", "Time may pass, but the memory of the people we've loved doesn't grow old. It is we who age.", "Smile with your heart, not just your mouth.", "Before they died, her mother had carried one of her intestines, and her daughter a lunch, and for that reason, however much happiness she experienced, she would always struggle to eat and breathe.", "She was also convinced that words, the ones you heard or read...came to you by chance, but not without reason.", "Life decays, countless cracks form over time. But it was those very cracks, the fragility, that determined a person's story; that made them want to keep going, to find out what happens next.", ""],
+     "author" : "Laura Imai Messina",
+     "image" : "https://m.media-amazon.com/images/I/711wi-zSxjL._AC_UF1000,1000_QL80_.jpg"
+   },
+   {
+     "title" : "Fear and Loathing in Las Vegas",
+     "quotes" : ["Every now and then when you life gets complicated and all the weasels start closing in, the only real cure is to load up on heinous chemicals and then drive like a bastard from Hollywood to Las Vegas", "In a closed society where everyone's guilty, the only real crime is getting caught. In a world of sin, the only final sin is stupidity.", "Reading the front page made me feel a lot better. Against that heinous background, my crimes were pale and meaningless.", "We were the Menace—not in disguise, but stone—obvious drug users, with a fragrantly cranked-up act that we intended to push all the way to the limit...not to move any final, sociological point, and not even as a conscious mockery: It was mainly a matter of life-styles, a sense of obligation and even duty.", "On page 49, he explains the \"four states of being in the cannabis society:\" Cool, Groovy, Hip, and Square—in that descending order. \"The Square is so seldom if ever cool,\" says Bloomquist. \"He is not  'with it,' that is he doesn't know 'What's happening.', he becomes 'groovy.' And after that with much luck and perseverance, he can rise to the rank of cool.", "Here were more than a thousand top-level cops telling each other \"we must come to terms with drug culture,\" but they had no idea where to start. They couldn't even find the damn thing."],
+     "author" : "Hunter S. Thompson",
+     "image" : "https://upload.wikimedia.org/wikipedia/en/7/7c/Fear_and_Loathing_in_Las_Vegas.jpg"
+  },
+  {
+    "title" : "Portal 2",
+    "quotes" : ["Science isn't about why, it's about why not.", "When life gives you lemons, don't make lemonade. Make life take the lemons back. Get mad! I don't want your damn lemons!", "Oh, in case you got covered in repulsion gel, here's some advice the lab boys gave me: DO NOT get covered in the repulsion gel.", "Alright, this next test may involve trace amounts of time travel. So, word of advice: If you meet yourself on the testing track, don't make eye contact. Lab boys tell me that'll wipe out time. Entirely, Forward and backward! So do both of yourselves a favor and just let that handsome devil go about his business.", "If you're hearing this, it means you're taking a long time on the catwalks between tests. The lab boys say that might be a fear reaction. I'm no psychiatrist, but coming from a bunch of eggheads who wouldn't recognize the thrill of danger if it walked up and snapped their little pink bras, that sounds like projection."],
+    "author" : "Cave Johnson",
+    "image" : "https://i1.theportalwiki.net/img/thumb/e/e9/Cave_Johnson_Painting_3.png/250px-Cave_Johnson_Painting_3.png"
+
+  },
+ {
+   "title" : "Portal Series",
+   "quotes": ["We've both said a lot of things you're going to regret.", "Remember before when I was talking about smelly garbage standing around being useless? That was a metaphor. I was actually talking about you.", "Here come the test results. 'You are a horrible person.' That's what it says. 'A horrible person.' We weren't even testing for that.", "The enrichment center reminds you that the Weighted Companion Cube will never threaten to stab you, and, in fact, cannot speak.", "I'm afraid you're about to become the immediate past president of the being alive club.", "If you become lightheaded from thirst, feel free to pass out.", "He wasn't just a moron. He's the product of the greatest minds of the century coming together with the expressed purpose of building the dumbest moron who has ever lived."],
+   "author": "GladOS",
+   "image" : "https://upload.wikimedia.org/wikipedia/en/9/9f/Portal_standalonebox.jpg"
+ },
+ {
+   "title": "Portal 2",
+   "quotes": ["You might have a minor case of serious brain damage."],
+   "author": "Wheatley",
+   "image" : "https://upload.wikimedia.org/wikipedia/en/thumb/f/f9/Portal2cover.jpg/250px-Portal2cover.jpg"
+ },
+ {
+   "title": "Portal",
+   "quotes": ["Warning: Neurotoxin pressure has reached dangerously unlethal levels."],
+   "author": "Emergency Alert",
+   "image" : "https://upload.wikimedia.org/wikipedia/en/thumb/f/f9/Portal2cover.jpg/250px-Portal2cover.jpg"
+ },
+ {
+   "title": "Half-Life",
+   "quotes": ["The right man in the wrong place can make all the difference in the world."],
+   "author": "G Man",
+   "image": "https://cdn.cloudflare.steamstatic.com/half-life.com/images/halflife/halflife_coverart.jpg"
+ },
+ {
+   
+   "title": "Half-Life",
+   "quotes": ["Tell me, Dr. Freeman, if you can. You have destroyed so much. What is it, exactly, have you created?."],
+   "author": "Dr. Martin Breen",
+   "image": "https://cdn2.steamgriddb.com/thumb/472c8a7841544965e844f15b115ddde2.jpg"
+ 
+ },
+ {
+   "title": "Dishonored",
+   "quotes": ["Strange how there's always a little more innocence left to lose.", "You watched and listened when the other men woiuld have shouted in rage; you held back instead of striking. So it is with the passing of the plague and Emily's ascension comes a golden age brough about by your hand."],
+   "author": "The Outsider",
+   "image": "https://cdn2.steamgriddb.com/thumb/cdcd545ab21376d35ccccf89637cbfb3.jpg"
+ },
+ {
+   "title": "Dishonored",
+   "quotes": ["It's a funny thing, ambition. It can take one to sublime heights or harrowing depths. And sometimes they are one and the same."],
+   "author": "Emily",
+   "image": "https://cdn2.steamgriddb.com/thumb/cdcd545ab21376d35ccccf89637cbfb3.jpg"
+ },
+ {
+   "title": "Dishonored",
+   "quotes": ["I've learned that all our choices matter, to someone, somewhere. And sooner or later, in ways we cannot always fathom, the consequences come back to us."],
+   "author": "David",
+   "image": "https://cdn2.steamgriddb.com/thumb/cdcd545ab21376d35ccccf89637cbfb3.jpg"
+ },
+ {
+   "title": "Paper Mario: The Thousand-Year Door",
+   "quotes": ["Great. Just great. Now I'm the mighty king of guys who talk to posters."],
+   "author": "Bowser",
+   "image": "https://cdn2.steamgriddb.com/thumb/ff8b8d230afe1473ac1b4134184bb236.jpg"
+ },
+ {
+   "title": "Paper Mario: The Thousand-Year Door",
+   "quotes": ["That's the gatekeeper. Every town has one, because if they didn't yoiu could just go wherever you want and beat the game so fast."],
+   "author": "Goombella",
+   "image": "https://cdn2.steamgriddb.com/thumb/ff8b8d230afe1473ac1b4134184bb236.jpg"
+ },
+ {
+   "title": "Paper Mario: The Thousand-Year Door",
+   "quotes": ["You rang, Dude? I mean, sir. You rang, Sir Grodus dude? Grodus? Sir Grodus, sir?"],
+   "author": "X-Naut Grunt",
+   "image": "https://cdn2.steamgriddb.com/thumb/ff8b8d230afe1473ac1b4134184bb236.jpg"
+ },
+ {
+   "title": "Paper Mario: The Thousand-Year Door",
+   "quotes": ["B-bowser! The evil king! And a deluded old hag!"],
+   "author": "Cheep Cheep",
+   "image": "https://cdn2.steamgriddb.com/thumb/ff8b8d230afe1473ac1b4134184bb236.jpg"
+ },
+ {
+   "title": "Paper Mario: The Thousand-Year Door",
+   "quotes": ["Weather in Glitzville is sunny, with a chance of more sun. It's above the clouds stupid."],
+   "author": "Pay Phone",
+   "image": "https://cdn2.steamgriddb.com/thumb/ff8b8d230afe1473ac1b4134184bb236.jpg"
+ },
+ {
+   "title": "Paper Mario: The Thousand-Year Door",
+   "quotes": ["Your name got stolen? Well I guess that happens from time to time."],
+   "author": "Vivian",
+   "image": "https://cdn2.steamgriddb.com/thumb/ff8b8d230afe1473ac1b4134184bb236.jpg"
+ },
+ {
+   "title": "Paper Mario: The Thousand-Year Door",
+   "quotes": ["There's this one game that just absolutely rules. It's called 'Fire Emblem.'"],
+   "author": "Toad",
+   "image": "https://cdn2.steamgriddb.com/thumb/ff8b8d230afe1473ac1b4134184bb236.jpg"
+ },
+ {
+   "title": "Fear and Loathing on the Campaign Trail '72",
+   "quotes": ["There is no way to avoid 'racist undertones' here. The simple heavy truth is that Washington is mainly a black city, and that most of the violent crime is therefore committed by blacks--not always against whites, but often enough to make the relatively white population very nervous about random social contracts with their black fellow citizens. After only ten days in this down I have noticed the Fear Syndrome clouding even my own mind: I find myself ignoring black hitchhikers, and every time I do it, I wonder, \"Why the fuck did you do that?\" and I tell myself, \"Well, I'll pick up the next one I see.\" and sometimes I do, but not always...", "Those bastards wouldn't even be [in Washington] if they weren't rotten. -Jerry, man on road Hunter stopped to help", "The world is full of dangerous beasts--but none quite as ugly and uncontrollable as a lawyer who has finally flipped off the tracks of Reason. He will run completely amok--like a Priest into sex, or a narcotic squad cop who suddenly decides to start sampling his contraband.", "There are issues enough. What is gone is the popular passion for them. Possibly, hope is gone. The failure of hope would be a terrible event, the blacks have never been cynical about America. But conversation you hear among the young now on the South Side of Chicago, up in Harlem or in Bedford-Stuyvesant, certainly suggests the birth of a new cynicism. In the light of what government is doing, you might well expect young blacks to lose hope in the power elites, but this is something different--a cold, personal indifference, a separation of man from man. What you hear and see is not rage, but injury, a withering of expectations. -DJR Bruckner, LA Times, 1972", "But there are not many people in Washington who take this notion of the 'youth vote' very seriously. Not even the candidates. The thinking here is that the young people who vote for the first time in '72 will split more or less along the same lines of the their parents, and that the addition of 25 million new (potential) voters means just another sudden mass that will have to be absorbed in the same old patterns...", "There are kids turned off from politics, they say. Most of 'em don't even want to hear about it. All they want to do these days is be around in waterbeds and smoke that goddamn marrywanna...yeah and just between me and you, Fred, I think it's all probably for the best.", "Mister Nixon's press handlers, for instance, have made it ominously clear that I shall <b>not</b> be given White House press credentials. The first time I called, they'd never heard of Rolling Stone. </ br> </ br> \"Rolling what?\" said the woman. </ br></ br>\"You'd better ask someone a little younger,\" I said.</ br> </ br>\"Thank you,\" she hissed. \"I'll do that.\"", "Objective journalism is a hard thing to come by these days. We all yearn for it, but who can point the way? The only man who comes to my mind, right offhand, is my good friend and colleague, Raoul Duke. Most journalists only <b>talk</b> about it objectively, but Dr. Duke grabs it straight by the fucking throat.", "Jesus! This gibberish could run on forever and even now I can see myself falling into the old trap that plagues every writer who gets sucked into this rotten business. You find yourself getting fascinated by the drifts and strange quirks of the game. After several weeks of this you can no longer give a flying fuck about who actually wins; the only thing that matters is the points spread...There is something perverse and perverted about dealing with life on this level.", "How many more of the goddamn elections are we going to have to write off as lame but 'regrettably necessary' holding actions? And how many more of these double-downer sideshows will be have to go through before we can get ourselves straight enough to put together some kind of national election that will give me and the at least 20 million people I tend to agree with a chance to vote <b>for<\b> something, instead of always being faced with that old familiar choice between the lesser of two evils.", "*regarding an event where Hunter was smoking too close to the fuel tank near Nixon's plane*</ br> </ br>\"Very bad show,\" I said. \"Especially when you remember that I did about three king-size Marlboros while we were standing there. Hell, I was flicking the butts away, lighting new ones...you people are lucky I'm a sane, reasonable journalist; otherwise I might have hurled my flaming Zippo into the fuel tank.\"</ br></ br>\"Not you,\" [Nick Ruwe, Nixon's chief advance man in New Hampshire] said. \"Egomaniacs don't do that kind of thing.\" He smiled. \" You wouldn't do anything you couldn't live to write about, would you?</ br>< br>\"You're probably right,\" I said. \"Kamikaze is not my style. I much prefer subtleties, the low-key approach--because I am, after all, a professional.", "The importance of Liking Yourself is a notion that fell heavily out of favor during the coptic, anti-ego frenzy of the Acid Era--but nobody guessed, back then, that the experiment might churn up this kind of hangover: a whole subculture of frightened illiterates with no faith in anything.", "Once they let you get away with running around for ten years like a king hoodlum, you tend to forget now and then that about half the people you meet live from one day to the next in a state of such fear and uncertainty that about half the time they honestly doubt their own sanity. These are the kind of people who really need to get hung up in depressing political trips. They are not ready for it Their boats are rocking so badly that all they want to do is get level long enough to think straight and avoid the next nightmare.", "There are only two ways to make it by in big-time politics today: One is to come on like a mean dinosaur, with a high-powered machine that scares the shit out of your entrenched opposition (like Daley or Nixon)...and the other is to tap the massive frustrated energies of a mainly young, disillusioned electorate that has long since abandoned the idea that we all have a <b>duty</b> to vote.", "Who is going to explain in 1976 that all the people who felt like they got burned in '72 should 'try again' for another bogus challenger? Four years from now there will be two entire generations--between the ages of twenty two and forty--who will not give a hoot in hell about <b>any</b> election, and their apathy will be rooted in personal experience. Four years from now it will be very difficult to convince anybody who has gone from Johnson/Goldwater to Humphrey/Nixon to Nixon/Muskie that there is any possible reason for getting involved in another bullshit election.", "Between the idea and reality...falls the shadow.", "On the face of it, 'the McGovern problem' looks like the ultimate proof-positive for the liberal cynics conviction that there is no room in American politics for an honest man. Which is probably true: if you take it for granted--along with McGovern and most of his backers--that 'American Politics' is synonymous with the traditional Two Party system: the Democrats and the Republicans, the Ins and the Outs, the Party in Power and the Loyal Opposition.", "My relations with the White House were extremely negative from the start; my application for press credentials was rejected out of hand. I wouldn't be needing them, they said. Because Rolling Stone is a 'music magazine' and there is not much music in the White House these days.", "\"You know,\" [Muskie college staffer] said,\"It's taken me half a goddamn day to figure out what it is that bothers me about these people. And I've finally figured it out.\" He glanced and chuckled at the Muskie people again. \"You know what it is?\" he said. \"It's because these people act like goddamn Republicans! That's the problem.\"", "*on Muskie's terrible campaign ads created by media guru Robert Squier*</ br></ br>I never saw the new ones, but the Squier originals were definitely a bit queer. They depicted Muskie as an extremely slow-spoken man who had probably spent half his life overcoming a speech impediment, only to find himself totally hooked on a bad downer habit or maybe even smack.", "The only possible good thing that can come out of this retched campaign is the ever-increasing likelihood that it will cause the Democratic Party to self-destruct. A lot of people are seriously worried about this but I am not one of them. I have never been much of a Party Man myself...and the more I learn about the realities of national politics, the more I am convinced that the Democratic Party is an atavistic endeavor.--more an Obstacle than a Vehicle--and that there is really no hope of accomplishing anything genuinely new or different in American Politics until the Democratic Party is done away with."],
+"author": "Hunter S. Thompson",
+"image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Fear_and_Loathing_on_the_Campaign_Trail_%2772_%281973_1st_ed_jacket_cover%29.jpg"
+ }] 
+}
